@@ -1,11 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-@media(min-width:1100px){
-  .hero-content{
-    padding-left: max(24px, calc((100vw - 1152px) / 2));
-  }
 @media (min-width: 1100px) {
   .hero-content {
     padding-left: max(24px, calc((100vw - 1152px) / 2));
@@ -20,4 +17,8 @@
 .location-image img,.specialty-photo img{object-fit:contain}
 @media(max-width:560px){.mobile-call{display:flex}}
 @media(min-width:561px){.mobile-call{display:none}}
-@media(min-width:1100px){.hero-content{padding-left:max(24px,calc((100vw - 1152px)/2))}
+@media (min-width: 1100px) {
+  .hero-content {
+    padding-left: max(24px, calc((100vw - 1152px) / 2));
+  }
+}
